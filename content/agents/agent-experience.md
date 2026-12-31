@@ -21,3 +21,10 @@ sources: ["https://x.com/fishwowatera/status/2137549427598627253", "https://gith
 
 - [Agent 上下文管理：原始历史、上下文与决策](context-management.md)
 - [Karpathy 的 LLM Wiki：知识编译而不是重复问答](../methods/llm-wiki.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [我喜欢秋天：Agent RSI 02（X 原帖）](../sources/reference-47a24572e326/index.md) · 仅登记来源
+- [openai/codex / codex-rs/memories/README.md](../sources/openai-codex/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

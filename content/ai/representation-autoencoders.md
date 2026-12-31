@@ -22,3 +22,10 @@ RAE 使用已有视觉表征能力的编码器，再训练解码器还原图像�
 - [VAE：从数据学习连续概率表示](vae.md)
 - [Vocos 与 TTS 频域声码器](../audio/vocos.md)
 - [360°-JEPA：全景视觉表征与几何预测](panoramic-jepa.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Diffusion Transformers with Representation Autoencoders](../sources/arxiv-2510-11690/index.md) · 已保存原文
+- [Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders](../sources/arxiv-2601-16208/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

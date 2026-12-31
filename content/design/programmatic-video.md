@@ -28,3 +28,12 @@ sources: ["https://github.com/heygen-com/hyperframes", "https://www.remotion.dev
 
 - [交互式知识讲解：设计与工程原则](interactive-visual-essays.md)
 - [AI Tutor：评价教学过程而非仅答案](../education/ai-tutor-evaluation.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [heygen-com/hyperframes / README.md](../sources/heygen-com-hyperframes/index.md) · 已保存原文
+- [Remotion 官方网站](../sources/reference-7448fc642eac/index.md) · 仅登记来源
+- [Manim Community 官方网站](../sources/reference-c0f64b5de366/index.md) · 仅登记来源
+- [Three.js 官方网站](../sources/reference-be9e40b9672b/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

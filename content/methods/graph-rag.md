@@ -22,3 +22,11 @@ sources: ["https://github.com/microsoft/graphrag", "https://github.com/HKUDS/Lig
 
 - [Karpathy 的 LLM Wiki：知识编译而不是重复问答](llm-wiki.md)
 - [Agent 上下文管理：原始历史、上下文与决策](../agents/context-management.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [microsoft/graphrag / README.md](../sources/microsoft-graphrag/index.md) · 已保存原文
+- [HKUDS/LightRAG / README.md](../sources/hkuds-lightrag/index.md) · 已保存原文
+- [OpenSPG/KAG / README.md](../sources/openspg-kag/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

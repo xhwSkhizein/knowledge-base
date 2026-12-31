@@ -24,3 +24,10 @@ sources: ["https://github.com/PaddlePaddle/PaddleOCR", "https://json-schema.org/
 - [文档 OCR：从检测到结构化结果的分层评估](document-recognition-evaluation.md)
 - [Agent 上下文管理：原始历史、上下文与决策](../agents/context-management.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [PaddlePaddle/PaddleOCR / README.md](../sources/paddlepaddle-paddleocr/index.md) · 已保存原文
+- [JSON Schema 官方文档](../sources/reference-320cc6d92fd9/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

@@ -23,3 +23,10 @@ DeepTutor 将知识组织与个性化学习作为 AI 辅导系统的重要方向
 
 - [交互式知识讲解：设计与工程原则](../design/interactive-visual-essays.md)
 - [程序化视频：从代码到教学动画](../design/programmatic-video.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [HKUDS/DeepTutor / README.md](../sources/hkuds-deeptutor/index.md) · 已保存原文
+- [DeepTutor 官方网站](../sources/reference-98c39ed4ba70/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

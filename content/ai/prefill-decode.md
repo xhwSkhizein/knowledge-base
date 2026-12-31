@@ -23,3 +23,10 @@ Prefill 处理整个输入序列并建立每层 K/V 缓存；Decode 每次产生
 
 - [推测解码：用并行验证减少串行推理](speculative-decoding.md)
 - [Agent 上下文管理：原始历史、上下文与决策](../agents/context-management.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Efficient Memory Management for Large Language Model Serving with PagedAttention](../sources/arxiv-2309-06180/index.md) · 已保存原文
+- [vllm-project/vllm / README.md](../sources/vllm-project-vllm/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

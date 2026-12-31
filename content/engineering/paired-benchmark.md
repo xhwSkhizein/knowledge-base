@@ -24,3 +24,10 @@ sources: ["https://www.spec.org/cpu2017/Docs/runrules.html", "https://github.com
 - [TTS 质量诊断：不要盲目换模型](../audio/tts-quality.md)
 - [文档 OCR：从检测到结构化结果的分层评估](../document-ai/document-recognition-evaluation.md)
 - [AI 界面的设计审查与验收](../design/ui-design-review.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [SPEC CPU 2017 Run and Reporting Rules](../sources/reference-29bc9b74199f/index.md) · 仅登记来源
+- [mlcommons/inference / README.md](../sources/mlcommons-inference/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

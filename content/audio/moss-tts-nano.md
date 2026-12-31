@@ -22,3 +22,9 @@ MOSS-TTS-Nano 面向轻量语音合成，公开仓库提供语音克隆和 CPU �
 
 - [Hojo-TTS-Light V2：连续潜变量与少步扩散](hojo-continuous-tts.md)
 - [TTS 质量诊断：不要盲目换模型](tts-quality.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [OpenMOSS/MOSS-TTS-Nano / README.md](../sources/openmoss-moss-tts-nano/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

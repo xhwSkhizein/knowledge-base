@@ -25,3 +25,11 @@ sources: ["https://arxiv.org/abs/2203.15556", "https://arxiv.org/abs/1503.02531"
 - [Mu-OCR 与多教师 On-Policy 蒸馏](../document-ai/multi-teacher-distillation.md)
 - [TTS 质量诊断：不要盲目换模型](../audio/tts-quality.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Training Compute-Optimal Large Language Models](../sources/reference-46fd66187ec3/index.md) · 仅登记来源
+- [Distilling the Knowledge in a Neural Network](../sources/reference-c31cb77e5fcf/index.md) · 仅登记来源
+- [LoRA: Low-Rank Adaptation of Large Language Models](../sources/reference-cae140a2c5e7/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

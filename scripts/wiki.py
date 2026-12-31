@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+from archives import read_manifest, generate_sources
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
@@ -95,10 +96,28 @@ def generated(groups):
         out[CONTENT/k/"index.md"] = folder
     home += "## 如何使用\n\n[知识库方法](methods/llm-wiki.md) · [更新记录](log.md) · [在 GitHub 修改](https://github.com/xhwSkhizein/knowledge-base)\n"
     out[CONTENT/"index.md"] = home
-    ledger = "# 公开来源登记\n\n仅保存公开 URL 与引用关系，不复制文章全文。由主题页元数据生成；来源记录不证明目标永远可访问。\n\n"
+    manifest = read_manifest(records)
+    archives = generate_sources(manifest, records)
+    out.update(archives)
+    count_archived = sum(r["status"] == "archived" for r in manifest.values())
+    home = home.replace("## 如何使用", f"## 原始资料\n\n**[原始资料库](sources/index.md)**：{count_archived} 份已归档原文 / {len(manifest)} 个已登记来源。每篇文章均连接到原始出处、归档状态与相关知识。\n\n## 如何使用")
+    out[CONTENT/"index.md"] = home
+    ledger = "# 公开来源登记\n\n[站内原始资料目录](../content/sources/index.md) · [归档清单](manifest.json)\n\n已许可的原文独立保存；仅登记来源没有本地全文。\n\n"
     for i,(url,items) in enumerate(sorted(records.items()),1):
-        ledger += f"{i}. [{url}]({url}) — " + "；".join(f"[{m['title']}](../content/{p.parent.name}/{p.name})" for p,m in items) + "\n"
+        ledger += f"{i}. [{url}]({url}) · [归档详情](../content/sources/{manifest[url]['id']}/index.md) — " + "；".join(f"[{m['title']}](../content/{p.parent.name}/{p.name})" for p,m in items) + "\n"
     out[ROOT/"source-records/index.md"] = ledger
+    start = "<!-- SOURCE-ARCHIVE:START -->"
+    end = "<!-- SOURCE-ARCHIVE:END -->"
+    for items in groups.values():
+        for p,m in items:
+            original = p.read_text()
+            clean = re.sub(r"\n*" + re.escape(start) + r".*?" + re.escape(end) + r"\n*", "\n", original, flags=re.S).rstrip()
+            section = "\n\n" + start + "\n## 原始资料档案\n\n"
+            for u in m["sources"]:
+                r = manifest[u]
+                status = "已保存原文" if r["status"] == "archived" else "仅登记来源"
+                section += f"- [{r['title']}](../sources/{r['id']}/index.md) · {status}\n"
+            out[p] = clean + section + end + "\n"
     return out
 
 def validate_links(path):
@@ -125,13 +144,18 @@ def main():
     output = generated(groups)
     if args.command == "sync":
         for p,s in output.items():
+            p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(s)
     errors = [f"stale generated file: {p.relative_to(ROOT)}" for p,s in output.items() if not p.exists() or p.read_text()!=s]
     for p in [*CONTENT.rglob("*.md"), *list((ROOT/"source-records").rglob("*.md")),ROOT/"README.md",ROOT/"AGENTS.md"]:
+        # Archive reading pages are generated from verified byte-identical public originals.
+        # They may contain upstream local example addresses and links; ordinary notes never bypass the guard.
+        if p.is_relative_to(CONTENT/"sources") and p != CONTENT/"sources/index.md":
+            continue
         errors.extend(validate_links(p))
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"OK: {sum(len(v) for v in groups.values())} notes, {len(output)} generated indexes, local links + disclosure guard passed")
+    print(f"OK: {sum(len(v) for v in groups.values())} notes, {len(output)} generated documents, archive hashes + local links + disclosure guard passed")
 
 if __name__ == "__main__":
     main()

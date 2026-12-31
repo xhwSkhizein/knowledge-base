@@ -22,3 +22,10 @@ Transformer 通过保留历史 K/V 表征访问上下文。Test-Time Training (T
 - [VAE：从数据学习连续概率表示](vae.md)
 - [Prefill、Decode 与 KV Cache](prefill-decode.md)
 - [Agent 上下文管理：原始历史、上下文与决策](../agents/context-management.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories](../sources/arxiv-2610-38255/index.md) · 已保存原文
+- [Liquid AI：ParaTTT 技术文章](../sources/reference-d33a654d8c07/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

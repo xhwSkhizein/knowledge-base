@@ -18,7 +18,9 @@ jobs:
         with:
           fetch-depth: 0
       - name: Verify public knowledge base
-        run: python3 scripts/wiki.py check
+        run: |
+          python3 scripts/wiki.py check
+          python3 -m unittest discover -s scripts -p "test_*.py"
       - uses: quartz-community/action@3bece8acc3f94316e0f0962d70d22f98125c52bc # v1
         with:
           quartz-version: 5.6.0

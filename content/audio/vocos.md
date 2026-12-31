@@ -22,3 +22,10 @@ sources: ["https://arxiv.org/abs/2306.00814", "https://github.com/gemelo-ai/voco
 - [VAE：从数据学习连续概率表示](../ai/vae.md)
 - [RAE：语义表征作为生成潜空间](../ai/representation-autoencoders.md)
 - [TTS 质量诊断：不要盲目换模型](tts-quality.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis](../sources/reference-cd9267df7e32/index.md) · 仅登记来源
+- [gemelo-ai/vocos / README.md](../sources/gemelo-ai-vocos/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

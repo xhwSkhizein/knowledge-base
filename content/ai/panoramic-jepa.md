@@ -20,3 +20,10 @@ JEPA 采用潜在表示预测而非要求像素级重建。360°-JEPA 将这一�
 ## 相关主题
 
 - [RAE：语义表征作为生成潜空间](representation-autoencoders.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [360°-JEPA: Latent Prediction Is All You Need (v2)](../sources/reference-b1a3dd049502/index.md) · 仅登记来源
+- [DeepCybo-PhysAI/360-JEPA / README.md](../sources/deepcybo-physai-360-jepa/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

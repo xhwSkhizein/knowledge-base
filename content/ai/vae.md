@@ -23,3 +23,10 @@ sources: ["https://arxiv.org/abs/1312.6114", "https://arxiv.org/abs/1711.00937"]
 - [ParaTTT：用可更新的权重保存上下文](parattt.md)
 - [Hojo-TTS-Light V2：连续潜变量与少步扩散](../audio/hojo-continuous-tts.md)
 - [Vocos 与 TTS 频域声码器](../audio/vocos.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Auto-Encoding Variational Bayes](../sources/reference-c7e0bc3f8888/index.md) · 仅登记来源
+- [Neural Discrete Representation Learning](../sources/reference-eee15157ed01/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

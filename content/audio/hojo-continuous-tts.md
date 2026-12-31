@@ -24,3 +24,9 @@ Hojo-TTS-Light V2 使用连续 Audio VAE 特征作为自回归模型的预测单
 - [Vocos 与 TTS 频域声码器](vocos.md)
 - [TTS 质量诊断：不要盲目换模型](tts-quality.md)
 - [MOSS-TTS-Nano 与轻量语音合成](moss-tts-nano.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Hojo-TTS-Light V2 Technical Report](../sources/reference-540e9f7c0607/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

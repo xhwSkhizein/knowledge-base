@@ -24,3 +24,10 @@ sources: ["https://arxiv.org/abs/2211.17192", "https://docs.vllm.ai/en/latest/fe
 - [MTP：模型内的多 token 预测](mtp.md)
 - [Prefill、Decode 与 KV Cache](prefill-decode.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Fast Inference from Transformers via Speculative Decoding](../sources/arxiv-2211-17192/index.md) · 已保存原文
+- [vLLM Speculative Decoding 文档](../sources/reference-e944a49aa351/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

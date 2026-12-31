@@ -58,6 +58,10 @@ description: "把零散的技术阅读编译成可持续增长的知识"
 - [Karpathy 的 LLM Wiki：知识编译而不是重复问答](methods/llm-wiki.md) · 分层 Markdown、增量维护、开源方案选型与发布
 - [GraphRAG、LightRAG 与 KAG](methods/graph-rag.md) · 传统检索、关系图谱与形式化推理的差别
 
+## 原始资料
+
+**[原始资料库](sources/index.md)**：31 份已归档原文 / 62 个已登记来源。每篇文章均连接到原始出处、归档状态与相关知识。
+
 ## 如何使用
 
 [知识库方法](methods/llm-wiki.md) · [更新记录](log.md) · [在 GitHub 修改](https://github.com/xhwSkhizein/knowledge-base)

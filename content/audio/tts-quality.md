@@ -31,3 +31,11 @@ sources: ["https://arxiv.org/abs/2306.00814", "https://arxiv.org/abs/2612.20795"
 - [Hojo-TTS-Light V2：连续潜变量与少步扩散](hojo-continuous-tts.md)
 - [MOSS-TTS-Nano 与轻量语音合成](moss-tts-nano.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis](../sources/reference-cd9267df7e32/index.md) · 仅登记来源
+- [Hojo-TTS-Light V2 Technical Report](../sources/reference-540e9f7c0607/index.md) · 仅登记来源
+- [QwenLM/Qwen3-ASR / README.md](../sources/qwenlm-qwen3-asr/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

@@ -24,3 +24,10 @@ sources: ["https://github.com/PaddlePaddle/PaddleOCR", "https://github.com/AndyL
 - [Mu-OCR 与多教师 On-Policy 蒸馏](multi-teacher-distillation.md)
 - [模型消除不确定性，规则落实确定性](model-rules-pipeline.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [PaddlePaddle/PaddleOCR / README.md](../sources/paddlepaddle-paddleocr/index.md) · 已保存原文
+- [AndyLiuYS-AI/Mu-OCR / README.md](../sources/andyliuys-ai-mu-ocr/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

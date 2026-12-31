@@ -61,3 +61,16 @@ sources: ["https://x.com/samwho/status/2138314134546440269", "https://teapawt.ne
 - [程序化视频：从代码到教学动画](programmatic-video.md)
 - [AI 界面的设计审查与验收](ui-design-review.md)
 - [AI Tutor：评价教学过程而非仅答案](../education/ai-tutor-evaluation.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Sam Rose：交互式知识讲解（X 原帖）](../sources/reference-5760b0717e3c/index.md) · 仅登记来源
+- [Sam Rose 交互式讲解讨论串（公开镜像）](../sources/reference-c98128b2351b/index.md) · 仅登记来源
+- [Sam Rose 作品集](../sources/reference-507d287c2250/index.md) · 仅登记来源
+- [Web Animation Performance Tier List](../sources/reference-424662718957/index.md) · 仅登记来源
+- [The Expensive Main Thread](../sources/reference-d240490cb339/index.md) · 仅登记来源
+- [Intersection Observer API](../sources/mdn-intersection-observer/index.md) · 已保存原文
+- [Web Workers API](../sources/mdn-web-workers/index.md) · 已保存原文
+- [`prefers-reduced-motion` CSS media feature](../sources/mdn-reduced-motion/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

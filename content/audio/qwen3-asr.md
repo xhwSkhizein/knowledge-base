@@ -22,3 +22,10 @@ Qwen3-ASR 提供 0.6B 与 1.7B 识别模型以及独立 Qwen3-ForcedAligner-0.6B
 - [Voxt：将等待转移到说话期间](low-latency-dictation.md)
 - [多人音频：说话人分段、分离和识别](speaker-diarization.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [QwenLM/Qwen3-ASR / README.md](../sources/qwenlm-qwen3-asr/index.md) · 已保存原文
+- [moona3k/mlx-qwen3-asr / README.md](../sources/moona3k-mlx-qwen3-asr/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

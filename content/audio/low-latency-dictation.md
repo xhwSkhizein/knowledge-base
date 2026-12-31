@@ -23,3 +23,10 @@ sources: ["https://www.sglang.io/blog/voxt-dictation", "https://github.com/AGIHu
 
 - [Qwen3-ASR：识别与时间戳是独立能力](qwen3-asr.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Voxt: Extending the Quality-Latency Frontier of Speech Dictation](../sources/reference-37790b7ad351/index.md) · 仅登记来源
+- [AGIHunt/blurt / README.md](../sources/agihunt-blurt/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

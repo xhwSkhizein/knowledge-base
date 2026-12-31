@@ -21,3 +21,10 @@ sources: ["https://github.com/AndyLiuYS-AI/Mu-OCR", "https://arxiv.org/abs/2106.
 
 - [文档 OCR：从检测到结构化结果的分层评估](document-recognition-evaluation.md)
 - [小模型训练：数据质量、覆盖与泛化](../ai/training-data-generalization.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [AndyLiuYS-AI/Mu-OCR / README.md](../sources/andyliuys-ai-mu-ocr/index.md) · 已保存原文
+- [LoRA: Low-Rank Adaptation of Large Language Models](../sources/reference-cae140a2c5e7/index.md) · 仅登记来源
+<!-- SOURCE-ARCHIVE:END -->

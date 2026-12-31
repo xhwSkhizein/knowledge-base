@@ -20,3 +20,10 @@ SPEAKER_00 通常仅是当前录音内的匿名编号，不代表跨录音身份
 ## 相关主题
 
 - [Qwen3-ASR：识别与时间戳是独立能力](qwen3-asr.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [pyannote/pyannote-audio / README.md](../sources/pyannote-pyannote-audio/index.md) · 已保存原文
+- [QwenLM/Qwen3-ASR / README.md](../sources/qwenlm-qwen3-asr/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

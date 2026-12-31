@@ -30,3 +30,12 @@ sources: ["https://x.com/fishwowatera/status/2137102686830899375", "https://gith
 - [Agent 的外层学习循环：经验与可复用技能](agent-experience.md)
 - [Prefill、Decode 与 KV Cache](../ai/prefill-decode.md)
 - [Karpathy 的 LLM Wiki：知识编译而不是重复问答](../methods/llm-wiki.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [我喜欢秋天：Agent 上下文工程（X 原帖）](../sources/reference-d3e7e7157df8/index.md) · 仅登记来源
+- [openai/codex / codex-rs/memories/README.md](../sources/openai-codex/index.md) · 已保存原文
+- [Claude Code：How Claude Code works](../sources/reference-2503516b43d1/index.md) · 仅登记来源
+- [earendil-works/pi / README.md](../sources/earendil-works-pi/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

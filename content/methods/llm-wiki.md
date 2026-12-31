@@ -48,3 +48,16 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "
 - [Agent 的外层学习循环：经验与可复用技能](../agents/agent-experience.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
 - [GraphRAG、LightRAG 与 KAG](graph-rag.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [Andrej Karpathy：LLM Wiki 原始 Gist](../sources/reference-91fc906a9943/index.md) · 仅登记来源
+- [micuintus/llm-wiki / README.md](../sources/micuintus-llm-wiki/index.md) · 已保存原文
+- [liangdabiao/llm-wiki](../sources/reference-74508b80e75b/index.md) · 仅登记来源
+- [lucasastorian/llmwiki / README.md](../sources/lucasastorian-llmwiki/index.md) · 已保存原文
+- [ddsyasas/llm-wiki / README.md](../sources/ddsyasas-llm-wiki/index.md) · 已保存原文
+- [Quartz 官方文档](../sources/reference-1d08f13fe152/index.md) · 仅登记来源
+- [quartz-community/action / README.md](../sources/quartz-community-action/index.md) · 已保存原文
+- [tobi/qmd / README.md](../sources/tobi-qmd/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

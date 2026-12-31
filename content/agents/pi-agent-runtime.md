@@ -27,3 +27,9 @@ Pi 提供模型调用、Agent 循环与编码助手组件；Agent loop 处理模
 - [Agent 上下文管理：原始历史、上下文与决策](context-management.md)
 - [Agent 的外层学习循环：经验与可复用技能](agent-experience.md)
 - [可靠的工程实验：配对对照与回归](../engineering/paired-benchmark.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [earendil-works/pi / README.md](../sources/earendil-works-pi/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

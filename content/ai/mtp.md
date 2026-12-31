@@ -21,3 +21,10 @@ Multi-Token Prediction 在训练阶段增加后续 token 的预测目标。DeepS
 
 - [推测解码：用并行验证减少串行推理](speculative-decoding.md)
 - [Prefill、Decode 与 KV Cache](prefill-decode.md)
+
+<!-- SOURCE-ARCHIVE:START -->
+## 原始资料档案
+
+- [DeepSeek-V3 Technical Report](../sources/reference-de539966b9f5/index.md) · 仅登记来源
+- [Fast Inference from Transformers via Speculative Decoding](../sources/arxiv-2211-17192/index.md) · 已保存原文
+<!-- SOURCE-ARCHIVE:END -->

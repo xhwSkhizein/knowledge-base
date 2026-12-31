@@ -5,6 +5,7 @@
 - [在线阅读](https://wiki.o-ai.tech/)
 - [知识索引](content/index.md)
 - [更新记录](content/log.md)
+- [原始资料库（全文归档、来源与版本）](content/sources/index.md)
 - [来源登记](source-records/index.md)
 - [Agent 维护规范](AGENTS.md)
 - [知识库方法与工具选型](content/methods/llm-wiki.md)
@@ -20,6 +21,8 @@ python3 scripts/wiki.py sync
 python3 scripts/wiki.py check
 ```
 
-`sync` 根据元数据更新分类索引及来源登记；`check` 验证元数据、索引及站内链接、一部分常见凭据/私有地址泄漏。发布前仍需人或 Agent 逐条审视内容，机器检查不能证明不存在私人信息或事实错误。
+`content/sources/` 保存经许可的原文（PDF/原始 Markdown 文本）、许可证和阅读页；主题笔记保留独立的知识摘要。`source-records/manifest.json` 登记出处、版本、许可和 SHA-256。未经转载许可的资料明确标为仅登记。
+
+`sync` 根据元数据更新分类索引、来源登记和原文阅读页；`check` 验证元数据、索引及站内链接、一部分常见凭据/私有地址泄漏。发布前仍需人或 Agent 逐条审视内容，机器检查不能证明不存在私人信息或事实错误。
 
 内容提交到 main 后由 GitHub Actions 自动发布。不要直接编辑生成的索引，不要提交私人对话、内部数据或任何访问凭据。
