@@ -65,7 +65,7 @@ sources: ["https://x.com/samwho/status/2138314134546440269", "https://teapawt.ne
 <!-- SOURCE-ARCHIVE:START -->
 ## 原始资料档案
 
-- [Sam Rose：交互式知识讲解（X 原帖）](../sources/reference-5760b0717e3c/index.md) · 仅登记来源
+- [Sam Rose：交互式知识讲解（讨论串）](../sources/reference-5760b0717e3c/index.md) · 仅登记来源
 - [Sam Rose 交互式讲解讨论串（公开镜像）](../sources/reference-c98128b2351b/index.md) · 仅登记来源
 - [Sam Rose 作品集](../sources/reference-507d287c2250/index.md) · 仅登记来源
 - [Web Animation Performance Tier List](../sources/reference-424662718957/index.md) · 仅登记来源

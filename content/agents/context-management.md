@@ -36,7 +36,7 @@ sources: ["https://x.com/fishwowatera/status/2137102686830899375", "https://gith
 <!-- SOURCE-ARCHIVE:START -->
 ## 原始资料档案
 
-- [我喜欢秋天：Agent 上下文工程（X 原帖）](../sources/reference-d3e7e7157df8/index.md) · 仅登记来源
+- [Context Engineering：从拆解 Codex 与 Claude Code Compaction 讲起](../sources/reference-d3e7e7157df8/index.md) · 仅登记来源
 - [openai/codex / codex-rs/memories/README.md](../sources/openai-codex/index.md) · 已保存原文
 - [Claude Code：How Claude Code works](../sources/reference-2503516b43d1/index.md) · 仅登记来源
 - [earendil-works/pi / README.md](../sources/earendil-works-pi/index.md) · 已保存原文

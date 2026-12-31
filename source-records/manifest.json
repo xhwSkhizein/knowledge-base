@@ -718,10 +718,18 @@
   {
     "url": "https://teapawt.net/samwho/status/2138314134546440269",
     "status": "reference",
-    "reason": "原帖及评论未核实公开转载许可；仅保留原始链接、公开讨论入口和独立整理的知识笔记。",
+    "reason": "未发现作者明确授权公开再发布全文或图片的许可；出处标注本身不等于转载授权。仅登记原始文章和独立整理的知识笔记。",
     "id": "reference-c98128b2351b",
     "title": "Sam Rose 交互式讲解讨论串（公开镜像）",
-    "checked_on": "2026-12-31"
+    "checked_on": "2026-12-31",
+    "author": "Sam Rose",
+    "author_handle": "samwho",
+    "published_at": "2026-12-30T16:39:52Z",
+    "published_date": "2026-12-31",
+    "original_url": "https://x.com/samwho/status/2138314134546440269",
+    "source_type": "mirror",
+    "archive_permission": "unverified",
+    "access_note": "2026-12-31 从当前网络检查返回 403；保留链接，但不能保证可访问。"
   },
   {
     "url": "https://threejs.org/",
@@ -791,34 +799,62 @@
   {
     "url": "https://x.com/fishwowatera/status/2137102686830899375",
     "status": "reference",
-    "reason": "原帖及评论未核实公开转载许可；仅保留原始链接、公开讨论入口和独立整理的知识笔记。",
+    "reason": "未发现作者明确授权公开再发布全文或图片的许可；出处标注本身不等于转载授权。仅登记原始文章和独立整理的知识笔记。",
     "id": "reference-d3e7e7157df8",
-    "title": "我喜欢秋天：Agent 上下文工程（X 原帖）",
-    "checked_on": "2026-12-31"
+    "title": "Context Engineering：从拆解 Codex 与 Claude Code Compaction 讲起",
+    "checked_on": "2026-12-31",
+    "author": "我喜欢秋天",
+    "author_handle": "FishWoWaterA",
+    "published_at": "2026-12-27T08:26:00Z",
+    "published_date": "2026-12-27",
+    "original_url": "https://x.com/FishWoWaterA/status/2137102686830899375",
+    "source_type": "x-article",
+    "archive_permission": "unverified"
   },
   {
     "url": "https://x.com/fishwowatera/status/2137549427598627253",
     "status": "reference",
-    "reason": "原帖及评论未核实公开转载许可；仅保留原始链接、公开讨论入口和独立整理的知识笔记。",
+    "reason": "未发现作者明确授权公开再发布全文或图片的许可；出处标注本身不等于转载授权。仅登记原始文章和独立整理的知识笔记。",
     "id": "reference-47a24572e326",
-    "title": "我喜欢秋天：Agent RSI 02（X 原帖）",
-    "checked_on": "2026-12-31"
+    "title": "Agent RSI 02：Memory 进化与 Skill 工作流——从第一性原理看前沿 Coding Agent 的记忆自进化架构",
+    "checked_on": "2026-12-31",
+    "author": "我喜欢秋天",
+    "author_handle": "FishWoWaterA",
+    "published_at": "2026-12-28T14:01:11Z",
+    "published_date": "2026-12-28",
+    "original_url": "https://x.com/FishWoWaterA/status/2137549427598627253",
+    "source_type": "x-article",
+    "archive_permission": "unverified"
   },
   {
     "url": "https://x.com/samwho/status/2138314134546440269",
     "status": "reference",
-    "reason": "原帖及评论未核实公开转载许可；仅保留原始链接、公开讨论入口和独立整理的知识笔记。",
+    "reason": "未发现作者明确授权公开再发布全文或图片的许可；出处标注本身不等于转载授权。仅登记原始文章和独立整理的知识笔记。",
     "id": "reference-5760b0717e3c",
-    "title": "Sam Rose：交互式知识讲解（X 原帖）",
-    "checked_on": "2026-12-31"
+    "title": "Sam Rose：交互式知识讲解（讨论串）",
+    "checked_on": "2026-12-31",
+    "author": "Sam Rose",
+    "author_handle": "samwho",
+    "published_at": "2026-12-30T16:39:52Z",
+    "published_date": "2026-12-31",
+    "original_url": "https://x.com/samwho/status/2138314134546440269",
+    "source_type": "x-thread",
+    "archive_permission": "unverified"
   },
   {
     "url": "https://x.com/tutumochi/status/2137183809544319305",
     "status": "reference",
-    "reason": "原帖及评论未核实公开转载许可；仅保留原始链接、公开讨论入口和独立整理的知识笔记。",
+    "reason": "未发现作者明确授权公开再发布全文或图片的许可；出处标注本身不等于转载授权。仅登记原始文章和独立整理的知识笔记。",
     "id": "reference-fc1fe8e5208e",
-    "title": "tutu：到底什么才叫设计？什么才叫 AI 味？（X 原帖）",
-    "checked_on": "2026-12-31"
+    "title": "到底什么才叫设计？什么才叫“AI 味”？",
+    "checked_on": "2026-12-31",
+    "author": "tutu",
+    "author_handle": "tutuMochi",
+    "published_at": "2026-12-27T13:48:21Z",
+    "published_date": "2026-12-27",
+    "original_url": "https://x.com/tutuMochi/status/2137183809544319305",
+    "source_type": "x-article",
+    "archive_permission": "unverified"
   },
   {
     "id": "pi-agent-core-1-12-0",

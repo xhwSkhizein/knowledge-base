@@ -221,7 +221,7 @@ def build(out):
     # Sources: archived originals are the default list, unarchived evidence has a separate tab.
     for state in ('archived','reference'):
         selected=[r for r in records.values() if r['status']==state]; current='/sources/' if state=='archived' else '/sources/references/'
-        intro=breadcrumb(('首页','/'))+f'<div class="page-intro"><span class="kicker">原始资料 · {len(records)} 个来源</span><h1>原始资料库</h1><p>原件保存在 GitHub，许可、版本与出处随资料一起保留。</p></div><div class="source-tabs">{anchor(f"已归档原文 {archived}","/sources/","selected" if state=="archived" else "")}{anchor(f"仅登记 {len(records)-archived}","/sources/references/","selected" if state=="reference" else "")}</div>'
+        intro=breadcrumb(('首页','/'))+f'<div class="page-intro"><span class="kicker">原始资料 · {len(records)} 个来源</span><h1>原始资料库</h1><p>原件保存在 GitHub，许可、版本与出处随资料一起保留。</p></div><div class="source-tabs">{anchor(f"已归档原文 {archived}","/sources/","selected" if state=="archived" else "")}{anchor(f"仅登记 {len(records)-archived}","/sources/references/","selected" if state=="reference" else "")}{anchor("X 文章","/sources/x/")}</div>'
         if state=='reference':intro+='<div class="quiet-callout">这些资料尚无明确的公开全文转载许可，或原站许可限制再发布。它们有来源记录与独立笔记，但不属于本地原文存档。</div>'
         grouping=defaultdict(list)
         for r in selected:grouping[citations[r['url']][0][1]['category']].append(r)
@@ -234,6 +234,12 @@ def build(out):
                 intro+=row(r['title'],desc,source_route(r),meta)
             intro+='</ul></section>'
         write(current,'原始资料库','完整原件与出处',intro,wide=True)
+    # X articles are easy to find, but a reference record is never presented as an archived original.
+    x_records=[r for r in records.values() if r.get('source_type','').startswith('x-')]
+    xlist=breadcrumb(('首页','/'),('原始资料','/sources/'))+'<div class="page-intro"><span class="kicker">X · '+str(len(x_records))+' 个原始出处</span><h1>X 文章与讨论</h1><p>按作者、日期查看原始文章。未有公开转载许可的全文不保存在本站。</p></div><div class="source-tabs">'+anchor('已归档原文','/sources/')+anchor('仅登记','/sources/references/')+anchor('X 文章','/sources/x/','selected')+'</div><ul class="result-list">'
+    for r in sorted(x_records,key=lambda r:r.get('published_at',''),reverse=True):
+        xlist+=row(r['title'],r['author']+' @'+r['author_handle']+' · '+r['published_date'],source_route(r),'X 原帖')
+    write('/sources/x/','X 文章与讨论','作者、发布时间与原始出处',xlist+'</ul>',wide=True)
     # Note reading: no technical metadata before the text; evidence surfaced as a compact entry.
     for p,m in allnotes:
         _,original=frontmatter(p); body=re.split(r'\n## 公开来源\b|\n<!-- SOURCE-ARCHIVE:START -->',original,maxsplit=1)[0]
@@ -242,6 +248,9 @@ def build(out):
         article,toc=sanitize(MD.render(body),p=p)
         rr=[records[u] for u in m['sources']]; n=sum(r['status']=='archived' for r in rr)
         main=breadcrumb(('首页','/'),(CATEGORIES[m['category']],'/'+m['category']+'/'))+f'<div class="reading-header"><span class="kicker">知识笔记 · {E(m["updated"])}</span><h1>{E(m["title"])}</h1><p class="dek">{E(m["description"])}</p><div class="tags">'+''.join(anchor(t,'/tags/'+quote(t)+'/') for t in m['tags'])+'</div></div>'
+        x=[r for r in rr if r.get('source_type','').startswith('x-')]
+        if x:
+            main+='<div class="article-attribution"><strong>文章来源</strong>'+''.join('<span>'+E(r['author'])+' @'+E(r['author_handle'])+' · '+E(r['published_date'])+' · '+anchor('X 原帖 ↗',r['original_url'])+'</span>' for r in x)+'<small>本页为独立整理的知识笔记，不是原文转载。</small></div>'
         main+=f'<div class="evidence-entry"><span><strong>关联原始资料</strong> · {n} 份已存档 / {len(rr)} 个来源</span>{anchor("查看原文 ↓","#evidence","text-action")}</div><article class="prose">{article}</article><section id="evidence" class="evidence-section"><div class="section-heading"><h2>原始资料与出处</h2><span>{len(rr)} 个来源</span></div><ul class="sources-list">'+''.join(source_card(r) for r in rr)+'</ul></section>'
         related=[]
         for other,om in allnotes:
@@ -257,6 +266,9 @@ def build(out):
     for r in records.values():
         current=source_route(r); saved=r['status']=='archived'; content=''; toc=[]
         top=breadcrumb(('首页','/'),('原始资料','/sources/'))+f'<div class="reading-header source-header">{status(r)}<h1>{E(r["title"])}</h1><p class="dek">{E(r.get("author","外部来源"))}'+(' · '+E(r['archived_on'])+' 归档' if saved else '')+'</p></div>'
+        if r.get('source_type','').startswith('x-') or r.get('source_type')=='mirror':
+            top+='<div class="article-attribution"><strong>来源</strong><span>'+E(r['author'])+' @'+E(r['author_handle'])+' · '+E(r['published_date'])+'（北京时间）</span><span>'+anchor('X 原帖 ↗',r['original_url'])+'</span></div>'
+            if r.get('access_note'):top+='<p class="subtle">'+E(r['access_note'])+'</p>'
         if saved:
             file=current+r['archive_file']; n_assets=sum(a['source_id']==r['id'] for a in ASSETS)
             if r['kind']=='pdf':

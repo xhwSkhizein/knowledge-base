@@ -27,6 +27,6 @@ sources: ["https://x.com/tutumochi/status/2137183809544319305", "https://www.w3.
 <!-- SOURCE-ARCHIVE:START -->
 ## 原始资料档案
 
-- [tutu：到底什么才叫设计？什么才叫 AI 味？（X 原帖）](../sources/reference-fc1fe8e5208e/index.md) · 仅登记来源
+- [到底什么才叫设计？什么才叫“AI 味”？](../sources/reference-fc1fe8e5208e/index.md) · 仅登记来源
 - [Web Content Accessibility Guidelines (WCAG) 2.2](../sources/reference-a3b0aa493d7c/index.md) · 已保存原文
 <!-- SOURCE-ARCHIVE:END -->

@@ -123,6 +123,8 @@ def generate_sources(records, citations):
             page = header(r['title'], '原始资料存档' if state=='archived' else '仅登记原始出处 · 未存档全文')
             page += '[原始资料目录](../index.md)\n\n'
             page += f"- 原始链接：[访问原站]({url})\n"
+            if r.get('source_type','').startswith('x-') or r.get('source_type')=='mirror':
+                page += f"- 作者：{r['author']} (@{r['author_handle']})\n- 发布日期：{r['published_date']}（北京时间）\n- [X 原帖]({r['original_url']})\n"
             if state == 'archived':
                 file = r['archive_file']
                 page += f"- **[直接阅读完整原文（{'PDF' if r['kind']=='pdf' else ('HTML 原件' if r['kind']=='html' else 'Markdown 文本')}）]({file})** · {r['size']:,} 字节\n"

@@ -25,6 +25,6 @@ sources: ["https://x.com/fishwowatera/status/2137549427598627253", "https://gith
 <!-- SOURCE-ARCHIVE:START -->
 ## 原始资料档案
 
-- [我喜欢秋天：Agent RSI 02（X 原帖）](../sources/reference-47a24572e326/index.md) · 仅登记来源
+- [Agent RSI 02：Memory 进化与 Skill 工作流——从第一性原理看前沿 Coding Agent 的记忆自进化架构](../sources/reference-47a24572e326/index.md) · 仅登记来源
 - [openai/codex / codex-rs/memories/README.md](../sources/openai-codex/index.md) · 已保存原文
 <!-- SOURCE-ARCHIVE:END -->

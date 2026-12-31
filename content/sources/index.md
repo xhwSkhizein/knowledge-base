@@ -50,9 +50,11 @@ description: "原文、出处、许可、版本与关联知识笔记"
 ## 仅登记来源：转载许可待核实或不允许公开全文
 
 - [360°-JEPA: Latent Prediction Is All You Need (v2)](reference-b1a3dd049502/index.md) · 360°-JEPA：全景视觉表征与几何预测
+- [Agent RSI 02：Memory 进化与 Skill 工作流——从第一性原理看前沿 Coding Agent 的记忆自进化架构](reference-47a24572e326/index.md) · Agent 的外层学习循环：经验与可复用技能
 - [Andrej Karpathy：LLM Wiki 原始 Gist](reference-91fc906a9943/index.md) · Karpathy 的 LLM Wiki：知识编译而不是重复问答
 - [Auto-Encoding Variational Bayes](reference-c7e0bc3f8888/index.md) · VAE：从数据学习连续概率表示
 - [Claude Code：How Claude Code works](reference-2503516b43d1/index.md) · Agent 上下文管理：原始历史、上下文与决策
+- [Context Engineering：从拆解 Codex 与 Claude Code Compaction 讲起](reference-d3e7e7157df8/index.md) · Agent 上下文管理：原始历史、上下文与决策
 - [DeepSeek-V3 Technical Report](reference-de539966b9f5/index.md) · MTP：模型内的多 token 预测
 - [DeepTutor 官方网站](reference-98c39ed4ba70/index.md) · AI Tutor：评价教学过程而非仅答案
 - [Distilling the Knowledge in a Neural Network](reference-c31cb77e5fcf/index.md) · 小模型训练：数据质量、覆盖与泛化
@@ -66,15 +68,13 @@ description: "原文、出处、许可、版本与关联知识笔记"
 - [Remotion 官方网站](reference-7448fc642eac/index.md) · 程序化视频：从代码到教学动画
 - [Sam Rose 交互式讲解讨论串（公开镜像）](reference-c98128b2351b/index.md) · 交互式知识讲解：设计与工程原则
 - [Sam Rose 作品集](reference-507d287c2250/index.md) · 交互式知识讲解：设计与工程原则
-- [Sam Rose：交互式知识讲解（X 原帖）](reference-5760b0717e3c/index.md) · 交互式知识讲解：设计与工程原则
+- [Sam Rose：交互式知识讲解（讨论串）](reference-5760b0717e3c/index.md) · 交互式知识讲解：设计与工程原则
 - [SPEC CPU 2017 Run and Reporting Rules](reference-29bc9b74199f/index.md) · 可靠的工程实验：配对对照与回归
 - [The Expensive Main Thread](reference-d240490cb339/index.md) · 交互式知识讲解：设计与工程原则
 - [Three.js 官方网站](reference-be9e40b9672b/index.md) · 程序化视频：从代码到教学动画
 - [Training Compute-Optimal Large Language Models](reference-46fd66187ec3/index.md) · 小模型训练：数据质量、覆盖与泛化
-- [tutu：到底什么才叫设计？什么才叫 AI 味？（X 原帖）](reference-fc1fe8e5208e/index.md) · AI 界面的设计审查与验收
 - [Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis](reference-cd9267df7e32/index.md) · Vocos 与 TTS 频域声码器 · TTS 质量诊断：不要盲目换模型
 - [Voxt: Extending the Quality-Latency Frontier of Speech Dictation](reference-37790b7ad351/index.md) · Voxt：将等待转移到说话期间
 - [Web Animation Performance Tier List](reference-424662718957/index.md) · 交互式知识讲解：设计与工程原则
-- [我喜欢秋天：Agent RSI 02（X 原帖）](reference-47a24572e326/index.md) · Agent 的外层学习循环：经验与可复用技能
-- [我喜欢秋天：Agent 上下文工程（X 原帖）](reference-d3e7e7157df8/index.md) · Agent 上下文管理：原始历史、上下文与决策
+- [到底什么才叫设计？什么才叫“AI 味”？](reference-fc1fe8e5208e/index.md) · AI 界面的设计审查与验收
 
