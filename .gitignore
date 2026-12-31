@@ -1,0 +1,9 @@
+.DS_Store
+.env*
+node_modules/
+public/
+.quartz/
+__pycache__/
+*.pyc
+private/
+inbox/
