@@ -25,4 +25,8 @@ python3 scripts/wiki.py check
 
 `sync` 根据元数据更新分类索引、来源登记和原文阅读页；`check` 验证元数据、索引及站内链接、一部分常见凭据/私有地址泄漏。发布前仍需人或 Agent 逐条审视内容，机器检查不能证明不存在私人信息或事实错误。
 
-内容提交到 main 后由 GitHub Actions 自动发布。不要直接编辑生成的索引，不要提交私人对话、内部数据或任何访问凭据。
+阅读站以独立的静态生成器为入口（`scripts/build_site.py`）；无数据库或后端服务，保留稳定文章 URL、原始资料、分类、标签、搜索及关联阅读。
+
+本地预览：`uv venv .site-venv && uv pip install -p .site-venv/bin/python -r requirements-site.txt`，随后运行 `.site-venv/bin/python scripts/build_site.py`、`.site-venv/bin/python scripts/check_site.py public` 和 `python3 -m http.server 8080 --directory public`。
+
+提交到 main 后由 GitHub Actions 自动发布。不要直接编辑生成的索引，不要提交私人对话、内部数据或任何访问凭据。

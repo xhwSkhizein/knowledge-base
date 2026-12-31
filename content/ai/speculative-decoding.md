@@ -29,5 +29,5 @@ sources: ["https://arxiv.org/abs/2211.17192", "https://docs.vllm.ai/en/latest/fe
 ## 原始资料档案
 
 - [Fast Inference from Transformers via Speculative Decoding](../sources/arxiv-2211-17192/index.md) · 已保存原文
-- [vLLM Speculative Decoding 文档](../sources/reference-e944a49aa351/index.md) · 仅登记来源
+- [vLLM Speculative Decoding 文档](../sources/reference-e944a49aa351/index.md) · 已保存原文
 <!-- SOURCE-ARCHIVE:END -->

@@ -31,7 +31,7 @@ def read_manifest(urls):
             for field in ('title','author','license','license_url','version','pinned_url','archived_on','notice','kind','archive_file','sha256','size'):
                 if not r.get(field):
                     raise ValueError(f"Missing archive provenance: {ident}/{field}")
-            if r['kind'] not in ('pdf','markdown') or r['archive_file'] != {'pdf':'original.pdf','markdown':'original.txt'}[r['kind']]:
+            if r['kind'] not in ('pdf','markdown','html') or r['archive_file'] != {'pdf':'original.pdf','markdown':'original.txt','html':'original.html.txt'}[r['kind']]:
                 raise ValueError(f"Unexpected archive format: {ident}")
             p = SOURCES / ident / r['archive_file']
             raw = p.read_bytes()
@@ -47,6 +47,18 @@ def read_manifest(urls):
             raise ValueError(f"Missing archive or reference-only reason: {ident}")
     if set(by_url) != set(urls):
         raise ValueError(f"Explicitly register every cited URL; missing={set(urls)-set(by_url)}, uncited={set(by_url)-set(urls)}")
+    assets_path = ROOT / "source-records/assets.json"
+    if assets_path.exists():
+        for item in json.loads(assets_path.read_text()):
+            owner = item["source_id"]
+            path = ROOT / item["destination"]
+            if owner not in ids or not path.resolve().is_relative_to((SOURCES/owner/'assets').resolve()):
+                raise ValueError(f"Invalid image archive: {item['destination']}")
+            if not item.get("license_url") or not item.get("pinned_url") or item['mime'] not in ('image/png','image/jpeg','image/webp','image/gif'):
+                raise ValueError(f"Missing image rights or unsupported format: {path}")
+            data = path.read_bytes()
+            if hashlib.sha256(data).hexdigest() != item['sha256'] or len(data) != item['size']:
+                raise ValueError(f"Image hash mismatch: {path}")
     return by_url
 
 
@@ -113,7 +125,7 @@ def generate_sources(records, citations):
             page += f"- 原始链接：[访问原站]({url})\n"
             if state == 'archived':
                 file = r['archive_file']
-                page += f"- **[直接阅读完整原文（{'PDF' if r['kind']=='pdf' else 'Markdown 文本'}）]({file})** · {r['size']:,} 字节\n"
+                page += f"- **[直接阅读完整原文（{'PDF' if r['kind']=='pdf' else ('HTML 原件' if r['kind']=='html' else 'Markdown 文本')}）]({file})** · {r['size']:,} 字节\n"
                 page += f"- 作者/贡献者：{r['author']}\n- 固定版本：[原始版本]({r['pinned_url']}) · `{r['version']}`\n- 许可：[{r['license']}]({r['license_url']})\n- 归档日期：{r['archived_on']}\n- SHA-256：`{r['sha256']}`\n- 完整度：{r['notice']}\n"
                 if r.get('license_evidence'): page += f"- [许可核验记录]({r['license_evidence']})\n"
                 if (SOURCES / ident / 'LICENSE.txt').exists(): page += '- [原仓库完整许可证](LICENSE.txt)\n'

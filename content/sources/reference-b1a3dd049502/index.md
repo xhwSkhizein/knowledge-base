@@ -7,7 +7,8 @@ description: "仅登记原始出处 · 未存档全文"
 
 - 原始链接：[访问原站](https://arxiv.org/html/2612.22573v2)
 - **状态：仅登记，原文未保存**
-- 原因：引用版本与当前许可记录版本不同，未核实旧版许可。
+- 原因：v2 明确为 arXiv 非独家分发许可，仅授权 arXiv 分发；已保存作者 MIT 项目 README 与方法图。
+- 已查许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/
 
 ## 摘要与关联知识
 

@@ -5,7 +5,7 @@ kind: "practice"
 tags: ["Agent", "上下文", "Compaction"]
 category: "agents"
 updated: "2026-12-31"
-sources: ["https://x.com/fishwowatera/status/2137102686830899375", "https://github.com/openai/codex/blob/main/codex-rs/memories/README.md", "https://code.claude.com/docs/en/how-claude-code-works", "https://github.com/earendil-works/pi"]
+sources: ["https://x.com/fishwowatera/status/2137102686830899375", "https://github.com/openai/codex/blob/main/codex-rs/memories/README.md", "https://code.claude.com/docs/en/how-claude-code-works", "https://github.com/earendil-works/pi", "https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/packages/agent/README.md"]
 ---
 
 上下文窗口不等于完整会话。分离：
@@ -18,6 +18,8 @@ sources: ["https://x.com/fishwowatera/status/2137102686830899375", "https://gith
 频繁修改系统提示或前缀历史可能破坏缓存复用。评价 token、缓存命中率、首 token 延迟、原始证据召回率与决策准确性。原始历史是可恢复的事实记录，摘要和笔记是派生视图。
 
 ## 公开来源
+
+- [Pi Agent Core 1.12.0 官方文档](https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/packages/agent/README.md)
 
 - [Context Engineering 文章](https://x.com/fishwowatera/status/2137102686830899375)
 - [Codex 记忆实现](https://github.com/openai/codex/blob/main/codex-rs/memories/README.md)
@@ -38,4 +40,5 @@ sources: ["https://x.com/fishwowatera/status/2137102686830899375", "https://gith
 - [openai/codex / codex-rs/memories/README.md](../sources/openai-codex/index.md) · 已保存原文
 - [Claude Code：How Claude Code works](../sources/reference-2503516b43d1/index.md) · 仅登记来源
 - [earendil-works/pi / README.md](../sources/earendil-works-pi/index.md) · 已保存原文
+- [Pi Agent Core 1.12.0 — README](../sources/pi-agent-core-1-12-0/index.md) · 已保存原文
 <!-- SOURCE-ARCHIVE:END -->

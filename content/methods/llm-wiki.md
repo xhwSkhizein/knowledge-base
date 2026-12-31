@@ -27,7 +27,7 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "
 | ddsyasas/llm-wiki | 本地优先 Wiki 应用 | 可视化和维护功能更多，需要额外运行环境 |
 | Quartz | Markdown 静态站生成，搜索、图谱、反向链接、公式 | 单独负责阅读和发布，并不负责事实检验 |
 
-初始选择不是直接复制完整应用，而是使用方法论、AGENTS.md、可移植 Markdown、Quartz 自动构建和确定性 guard。没有在线模型密钥、数据库或自建服务器。Obsidian 或 Git 可直接编辑。等全文检索确实不足再评估 qmd 等本地混合检索工具。
+初始选择是方法论、AGENTS.md、可移植 Markdown、Quartz 自动构建和确定性 guard。实际使用发现默认 Quartz 界面会把元数据和关系图放到正文之前，因此阅读层改为小型静态生成器，仍以 Markdown、独立原件及来源清单作为唯一数据源；原 Quartz 配置保留供参考，不再参与 Pages 发布。没有在线模型密钥、数据库或自建服务器。Obsidian 或 Git 可直接编辑。等全文检索确实不足再评估 qmd 等本地混合检索工具。
 
 公开场景与私有原始资料不同：这里的来源层只保存可公开的引用链接与元数据，不搬运私人对话、完整受保护文章或非授权数据。
 
@@ -57,7 +57,7 @@ sources: ["https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f", "
 - [liangdabiao/llm-wiki](../sources/reference-74508b80e75b/index.md) · 仅登记来源
 - [lucasastorian/llmwiki / README.md](../sources/lucasastorian-llmwiki/index.md) · 已保存原文
 - [ddsyasas/llm-wiki / README.md](../sources/ddsyasas-llm-wiki/index.md) · 已保存原文
-- [Quartz 官方文档](../sources/reference-1d08f13fe152/index.md) · 仅登记来源
+- [Quartz 5 官方文档首页](../sources/reference-1d08f13fe152/index.md) · 已保存原文
 - [quartz-community/action / README.md](../sources/quartz-community-action/index.md) · 已保存原文
 - [tobi/qmd / README.md](../sources/tobi-qmd/index.md) · 已保存原文
 <!-- SOURCE-ARCHIVE:END -->

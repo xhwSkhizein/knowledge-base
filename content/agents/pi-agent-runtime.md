@@ -5,7 +5,7 @@ kind: "concept"
 tags: ["Pi", "Agent", "工具"]
 category: "agents"
 updated: "2026-12-31"
-sources: ["https://github.com/earendil-works/pi"]
+sources: ["https://github.com/earendil-works/pi", "https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/packages/agent/README.md"]
 ---
 
 Pi 提供模型调用、Agent 循环与编码助手组件；Agent loop 处理模型输出、工具执行和后续推理。业务服务仍负责会话隔离、持久化、访问控制、配置、调度与并发。
@@ -20,6 +20,8 @@ Pi 提供模型调用、Agent 循环与编码助手组件；Agent loop 处理模
 
 ## 公开来源
 
+- [Pi Agent Core 1.12.0 官方文档](https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/packages/agent/README.md)
+
 - [Pi](https://github.com/earendil-works/pi)
 
 ## 相关主题
@@ -32,4 +34,5 @@ Pi 提供模型调用、Agent 循环与编码助手组件；Agent loop 处理模
 ## 原始资料档案
 
 - [earendil-works/pi / README.md](../sources/earendil-works-pi/index.md) · 已保存原文
+- [Pi Agent Core 1.12.0 — README](../sources/pi-agent-core-1-12-0/index.md) · 已保存原文
 <!-- SOURCE-ARCHIVE:END -->

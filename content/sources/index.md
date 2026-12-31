@@ -3,7 +3,7 @@ title: "原始资料库"
 description: "原文、出处、许可、版本与关联知识笔记"
 ---
 
-**62 个来源 · 31 份原文存档 · 31 个仅登记来源**
+**63 个来源 · 35 份原文存档 · 28 个仅登记来源**
 
 原始资料独立于主题笔记。已归档资料可直接从本站读取，不依赖原站；仅登记资料没有被冒充为原文。
 
@@ -35,12 +35,16 @@ description: "原文、出处、许可、版本与关联知识笔记"
 - [OpenSPG/KAG / README.md](openspg-kag/index.md) · GraphRAG、LightRAG 与 KAG
 - [PaddlePaddle/PaddleOCR / README.md](paddlepaddle-paddleocr/index.md) · 模型消除不确定性，规则落实确定性 · 文档 OCR：从检测到结构化结果的分层评估
 - [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories](arxiv-2610-38255/index.md) · ParaTTT：用可更新的权重保存上下文
+- [Pi Agent Core 1.12.0 — README](pi-agent-core-1-12-0/index.md) · Pi Agent：最小循环与业务服务边界 · Agent 上下文管理：原始历史、上下文与决策
 - [pyannote/pyannote-audio / README.md](pyannote-pyannote-audio/index.md) · 多人音频：说话人分段、分离和识别
+- [Quartz 5 官方文档首页](reference-1d08f13fe152/index.md) · Karpathy 的 LLM Wiki：知识编译而不是重复问答
 - [quartz-community/action / README.md](quartz-community-action/index.md) · Karpathy 的 LLM Wiki：知识编译而不是重复问答
 - [QwenLM/Qwen3-ASR / README.md](qwenlm-qwen3-asr/index.md) · TTS 质量诊断：不要盲目换模型 · 多人音频：说话人分段、分离和识别 · Qwen3-ASR：识别与时间戳是独立能力
 - [Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders](arxiv-2601-16208/index.md) · RAE：语义表征作为生成潜空间
 - [tobi/qmd / README.md](tobi-qmd/index.md) · Karpathy 的 LLM Wiki：知识编译而不是重复问答
+- [vLLM Speculative Decoding 文档](reference-e944a49aa351/index.md) · 推测解码：用并行验证减少串行推理
 - [vllm-project/vllm / README.md](vllm-project-vllm/index.md) · Prefill、Decode 与 KV Cache
+- [Web Content Accessibility Guidelines (WCAG) 2.2](reference-a3b0aa493d7c/index.md) · AI 界面的设计审查与验收
 - [Web Workers API](mdn-web-workers/index.md) · 交互式知识讲解：设计与工程原则
 
 ## 仅登记来源：转载许可待核实或不允许公开全文
@@ -59,7 +63,6 @@ description: "原文、出处、许可、版本与关联知识笔记"
 - [LoRA: Low-Rank Adaptation of Large Language Models](reference-cae140a2c5e7/index.md) · 小模型训练：数据质量、覆盖与泛化 · Mu-OCR 与多教师 On-Policy 蒸馏
 - [Manim Community 官方网站](reference-c0f64b5de366/index.md) · 程序化视频：从代码到教学动画
 - [Neural Discrete Representation Learning](reference-eee15157ed01/index.md) · VAE：从数据学习连续概率表示
-- [Quartz 官方文档](reference-1d08f13fe152/index.md) · Karpathy 的 LLM Wiki：知识编译而不是重复问答
 - [Remotion 官方网站](reference-7448fc642eac/index.md) · 程序化视频：从代码到教学动画
 - [Sam Rose 交互式讲解讨论串（公开镜像）](reference-c98128b2351b/index.md) · 交互式知识讲解：设计与工程原则
 - [Sam Rose 作品集](reference-507d287c2250/index.md) · 交互式知识讲解：设计与工程原则
@@ -69,11 +72,9 @@ description: "原文、出处、许可、版本与关联知识笔记"
 - [Three.js 官方网站](reference-be9e40b9672b/index.md) · 程序化视频：从代码到教学动画
 - [Training Compute-Optimal Large Language Models](reference-46fd66187ec3/index.md) · 小模型训练：数据质量、覆盖与泛化
 - [tutu：到底什么才叫设计？什么才叫 AI 味？（X 原帖）](reference-fc1fe8e5208e/index.md) · AI 界面的设计审查与验收
-- [vLLM Speculative Decoding 文档](reference-e944a49aa351/index.md) · 推测解码：用并行验证减少串行推理
 - [Vocos: Closing the gap between time-domain and Fourier-based neural vocoders for high-quality audio synthesis](reference-cd9267df7e32/index.md) · Vocos 与 TTS 频域声码器 · TTS 质量诊断：不要盲目换模型
 - [Voxt: Extending the Quality-Latency Frontier of Speech Dictation](reference-37790b7ad351/index.md) · Voxt：将等待转移到说话期间
 - [Web Animation Performance Tier List](reference-424662718957/index.md) · 交互式知识讲解：设计与工程原则
-- [Web Content Accessibility Guidelines (WCAG) 2.2](reference-a3b0aa493d7c/index.md) · AI 界面的设计审查与验收
 - [我喜欢秋天：Agent RSI 02（X 原帖）](reference-47a24572e326/index.md) · Agent 的外层学习循环：经验与可复用技能
 - [我喜欢秋天：Agent 上下文工程（X 原帖）](reference-d3e7e7157df8/index.md) · Agent 上下文管理：原始历史、上下文与决策
 

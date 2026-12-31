@@ -169,10 +169,11 @@
   {
     "url": "https://arxiv.org/html/2612.22573v2",
     "status": "reference",
-    "reason": "引用版本与当前许可记录版本不同，未核实旧版许可。",
+    "reason": "v2 明确为 arXiv 非独家分发许可，仅授权 arXiv 分发；已保存作者 MIT 项目 README 与方法图。",
     "id": "reference-b1a3dd049502",
     "title": "360°-JEPA: Latent Prediction Is All You Need (v2)",
-    "checked_on": "2026-12-31"
+    "checked_on": "2026-12-31",
+    "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
   },
   {
     "url": "https://code.claude.com/docs/en/how-claude-code-works",
@@ -242,12 +243,21 @@
     "notice": "原始 Markdown 文件字节完整保留；未复制图片、视频及外部链接目标。"
   },
   {
-    "url": "https://docs.vllm.ai/en/latest/features/spec_decode/",
-    "status": "reference",
-    "reason": "尚未核实可公开转载的全文许可；保留原始引用及独立主题笔记。",
     "id": "reference-e944a49aa351",
+    "url": "https://docs.vllm.ai/en/latest/features/spec_decode/",
     "title": "vLLM Speculative Decoding 文档",
-    "checked_on": "2026-12-31"
+    "author": "vLLM Contributors",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/vllm-project/vllm/blob/afd85c20444aa718cbe81e6161d54b2bce15e656/LICENSE",
+    "version": "afd85c20444aa718cbe81e6161d54b2bce15e656",
+    "pinned_url": "https://github.com/vllm-project/vllm/blob/afd85c20444aa718cbe81e6161d54b2bce15e656/docs/features/speculative_decoding/README.md",
+    "kind": "markdown",
+    "status": "archived",
+    "size": 20509,
+    "sha256": "de07f381dd39135ab02c0f7c476a89040a6e45698120b4ccdeadcb5e5d35a593",
+    "archive_file": "original.txt",
+    "archived_on": "2026-12-31",
+    "notice": "原始 Markdown 文件完整保留（固定版本）。"
   },
   {
     "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
@@ -681,12 +691,21 @@
     "checked_on": "2026-12-31"
   },
   {
-    "url": "https://quartz.jzhao.xyz/",
-    "status": "reference",
-    "reason": "尚未核实可公开转载的全文许可；保留原始引用及独立主题笔记。",
     "id": "reference-1d08f13fe152",
-    "title": "Quartz 官方文档",
-    "checked_on": "2026-12-31"
+    "url": "https://quartz.jzhao.xyz/",
+    "title": "Quartz 5 官方文档首页",
+    "author": "Quartz contributors / Jacky Zhao",
+    "license": "MIT",
+    "license_url": "https://github.com/jackyzha0/quartz/blob/260c208ebbb402fa1a70fb4122f9cc87ed943498/LICENSE.txt",
+    "version": "260c208ebbb402fa1a70fb4122f9cc87ed943498",
+    "pinned_url": "https://github.com/jackyzha0/quartz/blob/260c208ebbb402fa1a70fb4122f9cc87ed943498/docs/index.md",
+    "kind": "markdown",
+    "status": "archived",
+    "size": 3740,
+    "sha256": "ca453f6c8dce4522278da7bbd0b678f9a687a002291fed0adf3e3efa904a3a2b",
+    "archive_file": "original.txt",
+    "archived_on": "2026-12-31",
+    "notice": "Quartz 5 官方文档首页原 Markdown 完整保留。"
   },
   {
     "url": "https://samwho.dev/",
@@ -753,12 +772,21 @@
     "checked_on": "2026-12-31"
   },
   {
-    "url": "https://www.w3.org/TR/WCAG22/",
-    "status": "reference",
-    "reason": "尚未核实可公开转载的全文许可；保留原始引用及独立主题笔记。",
     "id": "reference-a3b0aa493d7c",
+    "url": "https://www.w3.org/TR/WCAG22/",
     "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
-    "checked_on": "2026-12-31"
+    "author": "W3C Accessibility Guidelines Working Group (World Wide Web Consortium)",
+    "license": "W3C Document License (2023)",
+    "license_url": "https://www.w3.org/copyright/document-license-2023/",
+    "version": "W3C Recommendation 12 December 2024",
+    "pinned_url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+    "kind": "html",
+    "status": "archived",
+    "size": 512457,
+    "sha256": "6e3c5fe397257cae509a2fb4752b73062cf8cbeb92c2cec618989b17e4cf7057",
+    "archive_file": "original.html.txt",
+    "archived_on": "2026-12-31",
+    "notice": "WCAG 2.2 正式版完整 HTML 原件（不改动）。保留版权声明、原始 URL 和文档状态。阅读版仅过滤脚本，不改变标准正文。 原件以文本下载，避免在本站执行第三方 HTML。"
   },
   {
     "url": "https://x.com/fishwowatera/status/2137102686830899375",
@@ -791,5 +819,22 @@
     "id": "reference-fc1fe8e5208e",
     "title": "tutu：到底什么才叫设计？什么才叫 AI 味？（X 原帖）",
     "checked_on": "2026-12-31"
+  },
+  {
+    "id": "pi-agent-core-1-12-0",
+    "url": "https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/packages/agent/README.md",
+    "title": "Pi Agent Core 1.12.0 — README",
+    "author": "Earendil Works / pi contributors",
+    "license": "MIT",
+    "license_url": "https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/LICENSE",
+    "version": "145f6b3a1f9239e82e587ad60a17290227ae1b55",
+    "pinned_url": "https://github.com/earendil-works/pi/blob/145f6b3a1f9239e82e587ad60a17290227ae1b55/packages/agent/README.md",
+    "kind": "markdown",
+    "status": "archived",
+    "size": 21951,
+    "sha256": "0265b1e9b00caefeda7bebb375e68cfccb974f0b9365d3749946344d6c083e4c",
+    "archive_file": "original.txt",
+    "archived_on": "2026-12-31",
+    "notice": "原始 Markdown 文件完整保留（固定版本）。"
   }
 ]

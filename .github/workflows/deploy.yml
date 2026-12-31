@@ -21,10 +21,15 @@ jobs:
         run: |
           python3 scripts/wiki.py check
           python3 -m unittest discover -s scripts -p "test_*.py"
-      - uses: quartz-community/action@3bece8acc3f94316e0f0962d70d22f98125c52bc # v1
+      - name: Build the static reading site
+        run: |
+          python3 -m venv .site-venv
+          .site-venv/bin/pip install -r requirements-site.txt
+          .site-venv/bin/python scripts/build_site.py
+          .site-venv/bin/python scripts/check_site.py public
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
-          quartz-version: 5.6.0
-          directory: content
+          path: public
   deploy:
     needs: build
     runs-on: ubuntu-latest
