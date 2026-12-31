@@ -2,7 +2,7 @@
 
 面向 AI、软件工程和交互式学习的长期技术知识库。以 Markdown 作为唯一的知识数据源，每次更新后自动构建 GitHub Pages 网站。
 
-- [在线阅读](https://xhwskhizein.github.io/knowledge-base/)
+- [在线阅读](https://wiki.o-ai.tech/)
 - [知识索引](content/index.md)
 - [更新记录](content/log.md)
 - [来源登记](source-records/index.md)

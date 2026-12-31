@@ -1,5 +1,5 @@
 extends: default
 configuration:
   pageTitle: 知识花园
-  baseUrl: xhwskhizein.github.io/knowledge-base
+  baseUrl: wiki.o-ai.tech
   locale: zh-CN
